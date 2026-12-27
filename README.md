@@ -17,5 +17,5 @@ Two commits, one focused experiment. It is a snapshot of an idea tested, not
 a maintained library.
 
 ## Next idea
-Re-run the same pipeline on a newer Wikipedia dump and diff the findings —
+Re-run the same pipeline on a newer Wikipedia dump and diff the findings ,
 what changed in the data over time is more interesting than a single snapshot.
