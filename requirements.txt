@@ -1,5 +1,5 @@
 # Selenium για web scraping
-selenium==4.15.2
+selenium==4.55.0
 webdriver-manager==4.0.1
 
 # MongoDB
