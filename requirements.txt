@@ -10,7 +10,7 @@ pyspark==3.5.0
 
 # Data manipulation
 pandas==2.1.4
-numpy==1.26.2
+numpy==2.5.5
 
 # Utilities
 python-dateutil==2.8.2
