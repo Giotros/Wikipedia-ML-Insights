@@ -179,3 +179,7 @@ $RECYCLE.BIN/
 .directory
 .Trash-*
 .nfs*
+# Additions to merge into .gitignore (skip lines already present)
+.venv/
+.ipynb_checkpoints/
+data/raw/
